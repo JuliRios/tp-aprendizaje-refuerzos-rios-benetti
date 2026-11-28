@@ -28,8 +28,7 @@ pd.set_option("display.precision", 3)
 FIG = ROOT / "outputs" / "figuras"; FIG.mkdir(parents=True, exist_ok=True)"""
 
 exploracion = [
-    "md:# 1. Exploración de datos y formulación del problema\n\nDataset: **Netflix** (752 ítems, 8 grupos). "
-    "Se compara con Goodreads sólo donde la consigna lo pide (popularity / item_mean entre datasets).",
+    "md:# 1. Exploración de datos y formulación del problema\n\nDataset elegido: **Netflix** (752 ítems, 8 grupos).",
     SETUP,
     """from protocolo.datos import load_train, load_test, split_by_user, num_items, make_episodes
 from tprl.paths import TP_DIR
@@ -131,14 +130,6 @@ display(pd.DataFrame({"ret": rets_mix, "eps": eps}).groupby("eps").ret.agg(["mea
     "**informativo**: una recomendación revela algo del grupo que mejora las siguientes.\n\n"
     "**Particiones.** `split_by_user` (90/10, estratificado por grupo, semilla 0): ninguna valoración de "
     "validación llega al entrenamiento. Test (1.600 usuarios nuevos) se usa una sola vez.",
-    """# Popularity / item_mean entre datasets: frecuencia vs calidad en Goodreads
-gr = load_train("goodreads")
-dg = pd.DataFrame([(u.group, it, r) for u in gr for it, r in zip(u.items, u.ratings)], columns=["group", "item", "rating"])
-bi = dg.groupby("item").rating.agg(["mean", "count"])
-print("Goodreads: corr(frecuencia, rating medio) =", round(bi["mean"].corr(bi["count"]), 3),
-      "| Netflix:", round(by_item["mean"].corr(by_item["count"]), 3))
-print("CV de la frecuencia por ítem — Goodreads:", round(bi["count"].std() / bi["count"].mean(), 3),
-      "Netflix:", round(by_item["count"].std() / by_item["count"].mean(), 3))""",
 ]
 
 resultados = [

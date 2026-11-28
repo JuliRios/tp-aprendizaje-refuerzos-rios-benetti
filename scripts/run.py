@@ -1,6 +1,6 @@
 """Experimentos del TP. Ejecutar desde la raíz del repo:
 
-    python scripts/run.py baselines                  # líneas base (val y test; random y mixto; netflix y goodreads)
+    python scripts/run.py baselines                  # líneas base de Netflix (val y test; logs random y mixto)
     python scripts/run.py dt-val    --logs random    # barrido del retorno pedido del DT en validación
     python scripts/run.py iql-val   --logs random    # barrido τ, β, γ de IQL en validación (π y máximo de Q)
     python scripts/run.py dt-rc-test --logs random   # return conditioning en test (retorno pedido vs obtenido)
@@ -104,7 +104,6 @@ def cmd_baselines(args) -> None:
     jobs = [
         ("netflix", "random", "val"), ("netflix", "mixto", "val"),
         ("netflix", "random", "test"), ("netflix", "mixto", "test"),
-        ("goodreads", "random", "test"), ("goodreads", "mixto", "test"),
     ]
     for dataset, logs, split in jobs:
         out = paths.OUTPUTS / "baselines" / f"{dataset}_{logs}_{split}"

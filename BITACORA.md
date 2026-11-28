@@ -25,7 +25,7 @@ Se usó un asistente de IA (Claude Code) para escribir código, scripts y borrad
 
 | # | Decisión | Por qué | Cómo se verificó |
 |---:|---|---|---|
-| 1 | Dataset **Netflix**; Goodreads sólo para las líneas base. | La consigna pide un dataset. Goodreads se usa para explicar el cambio de `popularity` e `item_mean` entre datasets. | — |
+| 1 | Dataset **Netflix**, el único que se usa en todo el trabajo. La pregunta de la sección 5 («por qué cambia el rendimiento de `popularity` e `item_mean` entre un dataset y otro») se interpreta como el cambio entre los **logs originales y los `mixto`**. | La consigna pide elegir un dataset. Netflix es el de la tabla de referencia del protocolo (también para logs `mixto`), y train y test tienen la misma escala de ratings. | Las líneas base reproducen la tabla del protocolo. |
 | 2 | Repo separado que **importa** el protocolo y los datos del repo del curso (`TP_DIR`). | La consigna pide no duplicar los datasets y así se usa el protocolo sin modificarlo. | Tests del protocolo y tabla de líneas base. |
 | 3 | **Evaluador por lotes** equivalente. | Con el protocolo, una red en CPU necesita unas 400 mil llamadas por política, del orden de horas. | Igualdad exacta de filas (test). |
 | 4 | Modelos chicos: DT con d = 64, 2 capas, 4 cabezas, sin dropout; IQL con GRU de d = 64. Entrenamiento: 6 épocas el DT y 5 IQL. | Sólo CPU. En CPU, el dropout ocupaba el 47 % del tiempo de cada paso (perfilado con `torch.profiler`). Hay unos 74 mil episodios, poco riesgo de sobreajuste. | Las curvas de validación no muestran sobreajuste. |
