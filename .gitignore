@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# temporales y caché regenerable
+outputs/tmp/
+outputs/tmp_*.py
+outputs/logs/
+outputs/lane_*_done
+# filas por sesión: se regeneran con scripts/run.py (son decenas de MB)
+outputs/eval/test/final_*/*/sesiones.csv
+outputs/baselines/*/sesiones.csv
+outputs/eval/test/dt_rc_*.csv
+outputs/eval/val/*.csv

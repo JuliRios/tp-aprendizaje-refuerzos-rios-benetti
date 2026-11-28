@@ -1,0 +1,11 @@
+# Versiones con las que se ejecutó el TP (Python 3.13.2, Windows 10, CPU).
+# torch CPU: pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+numpy==2.5.5
+pandas==2.3.3
+matplotlib==3.11.2
+pytest==9.2.0
+tabulate==0.10.0
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
