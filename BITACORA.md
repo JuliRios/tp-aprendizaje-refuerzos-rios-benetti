@@ -2,10 +2,12 @@
 
 ## Contribuciones
 
+El trabajo se hizo en conjunto. Los dos participamos en todas las partes, discutimos juntos cada decisión de modelado y revisamos los resultados y el reporte.
+
 | Integrante | Contribución |
 |---|---|
-| Julieta Rios | _(completar: p. ej. exploración, DT, return conditioning, reporte)_ |
-| Dario Benetti | _(completar: p. ej. IQL, líneas base, calidad de logs, reporte)_ |
+| Julieta Rios | Exploración de los datos y formulación del MDP; Decision Transformer y return conditioning; armado del repositorio y del pipeline; redacción del reporte. |
+| Dario Benetti | IQL y barrido de hiperparámetros; líneas base y evaluación en test; experimento de calidad de logs (random contra mixto); redacción del reporte. |
 
 ## Uso de IA
 
