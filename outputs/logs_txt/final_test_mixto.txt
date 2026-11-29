@@ -1,0 +1,74 @@
+                                 return  normalized  hit_rate  ndcg@10
+policy     warmup group_visible                                       
+DT (R̂=95) 0      False          87.798       0.671     0.880    0.860
+                  True           89.457       0.724     0.908    0.935
+           5      False          62.669       0.571     0.794    0.801
+                  True           67.514       0.740     0.918    0.933
+evaluado DT (R̂=95) 0
+                                 return  normalized  hit_rate  ndcg@10
+policy     warmup group_visible                                       
+DT (R̂=95) 0      False          87.921       0.669     0.883    0.883
+                  True           89.491       0.723     0.908    0.935
+           5      False          66.533       0.697     0.896    0.846
+                  True           67.304       0.732     0.913    0.933
+evaluado DT (R̂=95) 1
+                                 return  normalized  hit_rate  ndcg@10
+policy     warmup group_visible                                       
+DT (R̂=95) 0      False          87.855       0.674     0.881    0.819
+                  True           89.315       0.718     0.905    0.936
+           5      False          65.448       0.665     0.866    0.838
+                  True           67.434       0.736     0.917    0.933
+evaluado DT (R̂=95) 2
+                             return  normalized  hit_rate  ndcg@10
+policy warmup group_visible                                       
+IQL π  0      False          88.376       0.693     0.887    0.908
+              True           89.881       0.737     0.915    0.936
+       5      False          66.825       0.710     0.902    0.912
+              True           67.670       0.746     0.921    0.921
+evaluado IQL π 0
+                             return  normalized  hit_rate  ndcg@10
+policy warmup group_visible                                       
+IQL π  0      False          88.079       0.685     0.881    0.897
+              True           89.870       0.736     0.914    0.936
+       5      False          66.851       0.712     0.903    0.907
+              True           67.657       0.745     0.920    0.919
+evaluado IQL π 1
+                             return  normalized  hit_rate  ndcg@10
+policy warmup group_visible                                       
+IQL π  0      False          88.209       0.686     0.884    0.907
+              True           89.876       0.736     0.914    0.935
+       5      False          66.744       0.705     0.900    0.917
+              True           67.627       0.745     0.919    0.923
+evaluado IQL π 2
+                                return  normalized  hit_rate  ndcg@10
+policy    warmup group_visible                                       
+IQL máx Q 0      False          84.626       0.585     0.819    0.785
+                 True           88.874       0.698     0.902    0.924
+          5      False          65.310       0.649     0.863    0.900
+                 True           67.081       0.715     0.911    0.923
+evaluado IQL máx Q 0
+                                return  normalized  hit_rate  ndcg@10
+policy    warmup group_visible                                       
+IQL máx Q 0      False          85.731       0.614     0.837    0.806
+                 True           88.913       0.699     0.902    0.927
+          5      False          66.053       0.676     0.884    0.905
+                 True           67.140       0.716     0.912    0.925
+evaluado IQL máx Q 1
+                                return  normalized  hit_rate  ndcg@10
+policy    warmup group_visible                                       
+IQL máx Q 0      False          84.691       0.586     0.819    0.815
+                 True           88.909       0.695     0.904    0.923
+          5      False          65.881       0.670     0.878    0.906
+                 True           67.057       0.711     0.913    0.927
+evaluado IQL máx Q 2
+cond                                 visible_w0                 oculto_w0                visible_w5                 oculto_w5
+policy                                                                                                                       
+DT (R̂=95)             0.722 ± 0.003 [IC 0.005]  0.671 ± 0.003 [IC 0.005]  0.736 ± 0.004 [IC 0.005]  0.644 ± 0.066 [IC 0.006]
+IQL máx Q              0.697 ± 0.002 [IC 0.005]  0.595 ± 0.017 [IC 0.005]  0.714 ± 0.003 [IC 0.005]  0.665 ± 0.015 [IC 0.005]
+IQL π                  0.736 ± 0.000 [IC 0.005]  0.688 ± 0.004 [IC 0.005]  0.745 ± 0.001 [IC 0.005]  0.709 ± 0.003 [IC 0.005]
+group_mean                     0.741 [IC 0.005]          0.672 [IC 0.006]          0.750 [IC 0.005]          0.695 [IC 0.006]
+group_posterior                0.741 [IC 0.005]          0.705 [IC 0.005]          0.750 [IC 0.005]          0.727 [IC 0.005]
+item_mean                      0.672 [IC 0.006]          0.672 [IC 0.006]          0.695 [IC 0.006]          0.695 [IC 0.006]
+popularity                     0.688 [IC 0.005]          0.688 [IC 0.005]          0.704 [IC 0.005]          0.704 [IC 0.005]
+random                        -0.002 [IC 0.005]         -0.002 [IC 0.005]          0.003 [IC 0.006]          0.003 [IC 0.006]
+sistema_anterior_eps0          0.593 [IC 0.004]          0.542 [IC 0.005]          0.595 [IC 0.004]          0.546 [IC 0.005]

@@ -1,0 +1,16 @@
+evaluado dt_netflix_mixto_s0
+evaluado dt_netflix_mixto_s1
+evaluado dt_netflix_mixto_s2
+warmup             0             5        promedio
+group_visible  False   True  False   True         
+target                                            
+57.0           0.306 -0.213 -0.124 -0.288   -0.080
+67.0           0.408  0.101  0.189  0.050    0.187
+77.0           0.459  0.377  0.401  0.378    0.404
+84.0           0.488  0.540  0.490  0.556    0.519
+89.0           0.509  0.602  0.503  0.621    0.559
+95.0           0.526  0.634  0.495  0.644    0.575
+99.0           0.522  0.632  0.492  0.643    0.572
+104.0          0.515  0.630  0.490  0.641    0.569
+120.0          0.509  0.625  0.490  0.637    0.565
+retorno pedido elegido en val: 95.0

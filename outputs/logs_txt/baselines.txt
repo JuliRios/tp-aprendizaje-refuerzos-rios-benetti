@@ -1,0 +1,34 @@
+ya existe C:\Users\user\Documents\Diplo\tp-rl-dt-iql\outputs\baselines\netflix_random_val
+ya existe C:\Users\user\Documents\Diplo\tp-rl-dt-iql\outputs\baselines\netflix_mixto_val
+ya existe C:\Users\user\Documents\Diplo\tp-rl-dt-iql\outputs\baselines\netflix_random_test
+ya existe C:\Users\user\Documents\Diplo\tp-rl-dt-iql\outputs\baselines\netflix_mixto_test
+ya existe C:\Users\user\Documents\Diplo\tp-rl-dt-iql\outputs\baselines\goodreads_random_test
+>> goodreads mixto test
+                                            return  ...  ndcg@10
+policy                warmup group_visible          ...         
+group_mean            0      False          80.666  ...    0.670
+                             True           84.221  ...    0.748
+                      5      False          61.287  ...    0.671
+                             True           63.627  ...    0.747
+group_posterior       0      False          83.478  ...    0.683
+                             True           84.221  ...    0.748
+                      5      False          63.217  ...    0.718
+                             True           63.627  ...    0.747
+item_mean             0      False          80.666  ...    0.670
+                             True           80.666  ...    0.670
+                      5      False          61.287  ...    0.671
+                             True           61.287  ...    0.671
+popularity            0      False          81.906  ...    0.688
+                             True           81.906  ...    0.688
+                      5      False          61.730  ...    0.688
+                             True           61.730  ...    0.688
+random                0      False          71.020  ...    0.417
+                             True           71.020  ...    0.417
+                      5      False          53.218  ...    0.414
+                             True           53.218  ...    0.414
+sistema_anterior_eps0 0      False          75.992  ...    0.519
+                             True           79.103  ...    0.576
+                      5      False          57.032  ...    0.514
+                             True           59.410  ...    0.572
+
+[24 rows x 4 columns]

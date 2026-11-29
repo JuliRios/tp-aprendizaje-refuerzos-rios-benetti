@@ -13,3 +13,4 @@ outputs/eval/test/final_*/*/sesiones.csv
 outputs/baselines/*/sesiones.csv
 outputs/eval/test/dt_rc_*.csv
 outputs/eval/val/*.csv
+outputs/eval/.*

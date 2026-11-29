@@ -1,0 +1,6 @@
+evaluado iql_netflix_mixto_g0.9_t0.7_b10.0_s0
+warmup                     0             5        promedio
+group_visible          False   True  False   True         
+gamma tau beta policy                                     
+0.9   0.7 10.0 pi      0.561  0.638  0.578  0.649    0.606
+               q       0.536  0.630  0.562  0.641    0.592

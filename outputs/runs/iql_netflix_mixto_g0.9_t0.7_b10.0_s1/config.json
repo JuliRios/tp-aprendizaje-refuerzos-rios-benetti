@@ -1,0 +1,19 @@
+{
+  "dataset": "netflix",
+  "logs": "mixto",
+  "seed": 1,
+  "d_model": 64,
+  "gamma": 0.9,
+  "tau": 0.7,
+  "beta": 10.0,
+  "max_weight": 100.0,
+  "polyak": 0.005,
+  "epochs": 5,
+  "batch_size": 256,
+  "lr": 0.001,
+  "grad_clip": 1.0,
+  "p_hide_group": 0.3,
+  "out": "",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5"
+}

@@ -1,0 +1,28 @@
+evaluado iql_netflix_random_g0.0_t0.7_b3.0_s0
+evaluado iql_netflix_random_g0.0_t0.7_b10.0_s0
+evaluado iql_netflix_random_g0.0_t0.9_b3.0_s0
+evaluado iql_netflix_random_g0.0_t0.9_b10.0_s0
+evaluado iql_netflix_random_g0.9_t0.7_b3.0_s0
+evaluado iql_netflix_random_g0.9_t0.7_b10.0_s0
+evaluado iql_netflix_random_g0.9_t0.9_b3.0_s0
+evaluado iql_netflix_random_g0.9_t0.9_b10.0_s0
+warmup                     0             5        promedio
+group_visible          False   True  False   True         
+gamma tau beta policy                                     
+0.0   0.7 3.0  pi      0.548  0.646  0.573  0.654    0.605
+               q       0.554  0.647  0.576  0.656    0.608
+          10.0 pi      0.544  0.647  0.570  0.655    0.604
+               q       0.554  0.647  0.576  0.656    0.608
+      0.9 3.0  pi      0.549  0.646  0.572  0.654    0.605
+               q       0.554  0.647  0.576  0.656    0.608
+          10.0 pi      0.546  0.645  0.572  0.656    0.605
+               q       0.554  0.647  0.576  0.656    0.608
+0.9   0.7 3.0  pi      0.554  0.645  0.573  0.651    0.606
+               q       0.541  0.636  0.567  0.640    0.596
+          10.0 pi      0.552  0.646  0.576  0.653    0.607
+               q       0.541  0.636  0.567  0.640    0.596
+      0.9 3.0  pi      0.550  0.643  0.573  0.652    0.604
+               q       0.535  0.634  0.560  0.641    0.593
+          10.0 pi      0.545  0.642  0.568  0.652    0.602
+               q       0.535  0.634  0.560  0.641    0.593
+IQL elegido en val (π): {'iql': {'gamma': 0.9, 'tau': 0.7, 'beta': 10.0}, 'iql_gamma0': {'gamma': 0.0, 'tau': 0.9, 'beta': 3.0}, 'iql_gamma09': {'gamma': 0.9, 'tau': 0.7, 'beta': 10.0}}

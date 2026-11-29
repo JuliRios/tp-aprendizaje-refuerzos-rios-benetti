@@ -1,0 +1,6 @@
+[dt random s2] época 1: val CE 6.6123 (uniforme 6.6227)
+[dt random s2] época 2: val CE 6.5921 (uniforme 6.6227)
+[dt random s2] época 3: val CE 6.5895 (uniforme 6.6227)
+[dt random s2] época 4: val CE 6.5877 (uniforme 6.6227)
+[dt random s2] época 5: val CE 6.5868 (uniforme 6.6227)
+[dt random s2] época 6: val CE 6.5866 (uniforme 6.6227)

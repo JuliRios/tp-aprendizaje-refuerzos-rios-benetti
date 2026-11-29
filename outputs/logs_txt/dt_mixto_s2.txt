@@ -1,0 +1,6 @@
+[dt mixto s2] época 1: val CE 6.2783 (uniforme 6.6227)
+[dt mixto s2] época 2: val CE 6.2027 (uniforme 6.6227)
+[dt mixto s2] época 3: val CE 6.1847 (uniforme 6.6227)
+[dt mixto s2] época 4: val CE 6.1778 (uniforme 6.6227)
+[dt mixto s2] época 5: val CE 6.1724 (uniforme 6.6227)
+[dt mixto s2] época 6: val CE 6.1711 (uniforme 6.6227)

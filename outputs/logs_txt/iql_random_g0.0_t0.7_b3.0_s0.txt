@@ -1,0 +1,5 @@
+[iql_netflix_random_g0.0_t0.7_b3.0_s0] época 1: val_loss_v=0.032, val_loss_q=0.219, val_w_mean=1.025, val_w_clipped=0.000
+[iql_netflix_random_g0.0_t0.7_b3.0_s0] época 2: val_loss_v=0.054, val_loss_q=0.217, val_w_mean=1.170, val_w_clipped=0.000
+[iql_netflix_random_g0.0_t0.7_b3.0_s0] época 3: val_loss_v=0.061, val_loss_q=0.217, val_w_mean=1.192, val_w_clipped=0.000
+[iql_netflix_random_g0.0_t0.7_b3.0_s0] época 4: val_loss_v=0.062, val_loss_q=0.217, val_w_mean=1.188, val_w_clipped=0.000
+[iql_netflix_random_g0.0_t0.7_b3.0_s0] época 5: val_loss_v=0.063, val_loss_q=0.217, val_w_mean=1.227, val_w_clipped=0.000
